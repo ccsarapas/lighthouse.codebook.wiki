@@ -78,6 +78,10 @@
 
 #### ◾ make it so `.val_labs_sep1` and `.val_labs_sep1` can just take fixed strings without needing to escape regex specials
 
+#### ◾ refactor internal functions to use quoted variable names instead of quosures where this would reduce complexity
+- I feel like in many cases I'm converting to and from quosures multiple times... 
+- may be easier to turn tidy selection to character vector of var names once at higher level, then work with that thereafter
+
 #### ◾ option to make checkbox variables logical for REDCap data
 
 ## SPSS extension
