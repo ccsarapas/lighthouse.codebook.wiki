@@ -39,6 +39,8 @@
    | difftime | 9.35 minutes | 1.98 minutes |
    | hms | 12:01:22 PM CDT | 4.5 hours |
 
+- default to largest applicable unit (sec, min, hr, day, week, year), maybe with option to specify a unit instead?
+
 #### ◾ allow user to specify stats to include in numeric summaries
 - would want to expose functions for range, skew, kurtosis etc
 - for skew and kurtosis:
