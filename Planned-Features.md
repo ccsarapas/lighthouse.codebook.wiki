@@ -1,9 +1,13 @@
 ## To implement:
 #### ◾ option to group numeric summaries in rows rather than columns
 - probably with ability to specify different grouping vars for rows and columns
+- probably don't bother implementing for categorical / text
+- if I do both of these though, the API gets confusing... 
+  - e.g., could have separate args for `group_by_cols` and `group_by_rows`, but groups on categorical tab would still all be in cols even if specified in `group_by_rows`
+  - I guess I could keep main `group_by` arg, then add like a `group_by_rows_numeric` to specify which variables to put in rows...
+  - could expose more specific options for grouping in numeric vs. categorical/text summaries... but would still need to have intuitive default behavior
 - maybe option to include "total" / "overall" row 
   - and for that matter total/overall column
-- probably don't bother implementing for categorical / text
 
 #### ◾ add note that numeric summaries exclude missing values
 
