@@ -5,6 +5,23 @@
   - and for that matter total/overall column
 - probably don't bother implementing for categorical / text
 
+#### ◾ add note that numeric summaries exclude missing values
+
+#### ◾ alternative labeling for "user missings"
+- options for overview tab:
+  - "special codes" or "special values"
+  - "sentinel codes / values"
+  - "reserve codes"
+  - "consistency codes"
+- options for summary tabs:
+  - "excluded" rather than "missing"
+- probably implement as an optional alternative to "user missings" language
+
+#### ◾ add (optional?) sheet showing
+- call or argument values used
+- package info and links
+- could split these up: include package info / links in overview page header or footer, and option to include tab with argument values
+
 #### ◾ summaries for datetimes etc
 - ie, dates, datetimes, difftimes / hms
 - will have most or all of the same summary stats as numeric
@@ -24,27 +41,11 @@
   - could re-export from moments package; however moments is GPL so would have to switch license
   - probably just do my own implementation as they're pretty straightforward
 
-#### ◾ specify variables to omit from summaries
-
 #### ◾ implement `.rmv_html` and `.rmv_line_breaks` for `cb_create_spss`
 
 #### ◾ move lesser-used options into `.options` arg and/or global options
 
-#### ◾ add note that numeric summaries exclude missing values
-
-#### ◾ alternative labeling for "user missings"
-- options for overview tab:
-  - "special codes" or "special values"
-  - "sentinel codes / values"
-  - "reserve codes"
-  - "consistency codes"
-- options for summary tabs:
-  - "excluded" rather than "missing"
-- probably implement as an optional alternative to "user missings" language
-
-#### ◾ add (optional?) sheet showing
-- call or argument values used
-- package info and links
+#### ◾ specify variables to omit from summaries
 
 ## To consider:
 #### ◾ option to display detailed missing value info for numeric summaries
