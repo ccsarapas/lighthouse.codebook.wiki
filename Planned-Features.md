@@ -49,6 +49,11 @@
 
 #### ◾ move lesser-used options into `.options` arg and/or global options
 
+#### ◾ really ought to add some tests
+- could be just high-level tests to start - e.g., run `cb_create*()`, `cb_summarize_*()` and compare to saved expected outputs
+  - for `cb_write()`, could split `cb_write_codebook()` into separate codebook prep and save-to-disk functions; the former would return an openxlsx2 object which could be tested against
+  - although this would only really work for like refactors or some bug fixes; new features would by definition change these outputs...
+
 #### ◾ specify variables to omit from summaries
 
 ## To consider:
