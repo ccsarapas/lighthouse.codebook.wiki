@@ -71,6 +71,17 @@
  
 #### ◾ sparklines
 
+#### ◾ refactor construction and use of lookups
+- currently lookups are created in `cb_add_lookups()`, but sorted in later functions such as `cb_label_data()` and `cb_add_val_labels_col()`
+  - could they be sorted at time of creation?
+- lookups are "reconciled" with missing values in `cb_reconcile_missing_labels()`, called in `cb_label_data()`; the "reconciled" values are used in labelling data, but not saved back to lookup attributes
+  - could/should the "reconciled" values be saved to the lookup attributes?
+  - could this happen at time of creation?
+- `cb_summarize_categorical_impl()` uses `val_labs <- attr(cb, "vals_by_label")` and `user_missings <- labelled::na_values(data)`, then does tries to combine / reconcile these (starting at `for (nm in names(val_labs))`)
+  - is this duplicating what `cb_reconcile_missing_labels()` and `cb_label_data()` have already done?
+  - could `cb_summarize_categorical_impl()` instead use `val_labs <- labelled::val_labels(data)` and `user_missings <- labelled::na_values(data)` to take advantage of this?
+  - I tried just changing these two lines and it didn't work as expected, but worth more investigation
+
 #### ◾ make it so `.val_labs_sep1` and `.val_labs_sep1` can just take fixed strings without needing to escape regex specials
 
 #### ◾ option to make checkbox variables logical for REDCap data
