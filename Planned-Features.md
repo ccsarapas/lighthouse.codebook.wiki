@@ -2,16 +2,6 @@
 
 #### ◾ add note that numeric summaries exclude missing values
 
-#### ◾ alternative labeling for "user missings"
-- options for overview tab:
-  - "special codes" or "special values"
-  - "sentinel codes / values"
-  - "reserve codes"
-  - "consistency codes"
-- options for summary tabs:
-  - "excluded" rather than "missing"
-- probably implement as an optional alternative to "user missings" language
-
 #### ◾ add (optional?) sheet showing
 - call or argument values used
 - package info and links
@@ -92,7 +82,17 @@
 
 ## Implemented
 
-#### ~~◾ refactor internal functions to use quoted variable names instead of quosures where this would reduce complexity~~
+#### ◾ ~~refactor internal functions to use quoted variable names instead of quosures where this would reduce complexity~~
 - done for summary and write functions, not create functions
 
-#### ~~◾ option to group numeric summaries in rows rather than columns~~
+#### ◾ ~~option to group numeric summaries in rows rather than columns~~
+
+#### ◾ ~~alternative labeling for "user missings"~~
+- ~~options for overview tab:~~
+  - ~~"special codes" or "special values"~~
+  - ~~"sentinel codes / values"~~
+  - ~~"reserve codes"~~
+  - ~~"consistency codes"~~
+- ~~options for summary tabs:~~
+  - ~~"excluded" rather than "missing"~~
+  - ~~probably implement as an optional alternative to "user missings" language~~
