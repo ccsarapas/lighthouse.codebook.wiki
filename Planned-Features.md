@@ -1,12 +1,5 @@
 #
 
-#### ◾ add note that numeric summaries exclude missing values
-
-#### ◾ add (optional?) sheet showing
-- call or argument values used
-- package info and links
-- could split these up: include package info / links in overview page header or footer, and option to include tab with argument values
-
 #### ◾ summaries for datetimes etc
 - ie, dates, datetimes, difftimes / hms
 - will have most or all of the same summary stats as numeric
@@ -21,6 +14,8 @@
    | hms | 12:01:22 PM CDT | 4.5 hours |
 
 - default to largest applicable unit (sec, min, hr, day, week, year), maybe with option to specify a unit instead?
+
+#### ◾ option to summarize user missing values for numeric variables
 
 #### ◾ allow user to specify stats to include in numeric summaries
 - would want to expose functions for range, skew, kurtosis etc
@@ -71,6 +66,13 @@
   - is this duplicating what `cb_reconcile_missing_labels()` and `cb_label_data()` have already done?
   - could `cb_summarize_categorical_impl()` instead use `val_labs <- labelled::val_labels(data)` and `user_missings <- labelled::na_values(data)` to take advantage of this?
   - I tried just changing these two lines and it didn't work as expected, but worth more investigation
+
+#### ◾ add note that numeric summaries exclude missing values
+
+#### ◾ add (optional?) sheet showing
+- call or argument values used
+- package info and links
+- could split these up: include package info / links in overview page header or footer, and option to include tab with argument values
 
 #### ◾ make it so `.val_labs_sep1` and `.val_labs_sep1` can just take fixed strings without needing to escape regex specials
 
