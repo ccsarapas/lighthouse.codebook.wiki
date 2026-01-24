@@ -1,6 +1,4 @@
 ## To implement:
-#### ◾ wrapper around `cb_create() |> cb_write()`
-
 #### ◾ summaries for datetimes etc
 - ie, dates, datetimes, difftimes / hms
 - will have most or all of the same summary stats as numeric
@@ -37,6 +35,8 @@
 
 ## To consider:
 #### ◾ option to display detailed missing value info for numeric summaries
+
+#### ◾ wrapper around `cb_create() |> cb_write()`
 
 #### ◾ Stata support
 
