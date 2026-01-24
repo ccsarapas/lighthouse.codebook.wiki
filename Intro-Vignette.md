@@ -2,7 +2,8 @@
 
 1. First, create a "codebook" object in R from data and, optionally, metadata.
 2. Then, use this to write an Excel workbook to disk with codebook and summary info using `cb_write()`.
-3. The codebook object can also be used to create other objects in R, including transformed data (`cb_get_data()`) and summaries (`cb_summarize_*()`).
+3. In many cases, may do this in a single pipeline, `data |> cb_create() |> cb_write(path)`.
+4. However, the codebook object can also be used to create other objects in R, such as transformed data (`cb_get_data()`) and summaries (`cb_summarize_*()`).
 
 ### Creating codebooks
 
