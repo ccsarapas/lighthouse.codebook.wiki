@@ -1,4 +1,5 @@
-#
+## To implement:
+#### ◾ wrapper around `cb_create() |> cb_write()`
 
 #### ◾ summaries for datetimes etc
 - ie, dates, datetimes, difftimes / hms
