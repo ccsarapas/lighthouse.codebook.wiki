@@ -8,9 +8,22 @@
 ### Creating codebooks
 
 1. In simplest case, use `cb_create()` with "basic" dataframe.
-2. Use `cb_create()` with metadata.
-   - Can use `cb_create()` args to specify columns in metadata, separators for value labels...
-3. Make separate short vignettes for SPSS and RedCAP data and reference / link to them here
+   - \*\*\* make a simpler example dataframe for this
+   - simple eg code
+2. Other options (probably have separate vignette for each of these?):
+   - Use `cb_create()` with user-supplied metadata (link to vignette).
+   - Use `cb_create_redcap()` with data and metadata exported from REDCap (link to vignette).
+   - Use `cb_create_spss()` with SPSS data imported using haven (link to vignette).
+
+### User-supplied metadata (maybe probably in separate vignette?)
+   - by default, `cb_create()` expects columns `"name"` with variable names, `"label"` with variable labels, and `"val_labels"` with value labels.
+   - however, only `"name"` is required.
+   - alternate names in `metadata` can be specified using `.name`, `.var_label`, and `.val_labels` arg. (or you can just change the names in `metadata`.)
+   - value labels should be a single string per variable; specify separators
+   - can keep additional columns from metadata by passing to `...`
+
+### What about these next two sections -- do they get repeated in all three specific vignettes, or just included here?
+   - maybe should have a *very* basic demo of all 4 methods of `cb_create()` in this vignette, and link to other vignettes for more details, just so it doesn't feel quite so fragmented?
 
 ### Missing values
 
