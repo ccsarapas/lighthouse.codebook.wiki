@@ -10,7 +10,7 @@
 1. In simplest case, use `cb_create()` with "basic" dataframe.
    - \*\*\* make a simpler example dataframe for this
    - simple eg code
-2. Other options (probably have separate vignette for each of these?):
+2. Other options - probably show *very* briefly, then link to separate vignette for each:
    - Use `cb_create()` with user-supplied metadata (link to vignette).
    - Use `cb_create_redcap()` with data and metadata exported from REDCap (link to vignette).
    - Use `cb_create_spss()` with SPSS data imported using haven (link to vignette).
