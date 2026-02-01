@@ -34,6 +34,10 @@
 #### ◾ specify variables to omit from summaries
 
 ## To consider:
+#### ◾ Move some arguments from `cb_create()` to `cb_write()`.
+- Move arguments that control how information is displayed to `cb_write()`, leaving only arguments that control how information is read from the dataset / metadata in `cb_create()`.
+- So `.split_var_labels`, `.include_types`, `.include_r_classes`, and `.user_missing_col` should be moved to `cb_write()`.
+
 #### ◾ option to display detailed missing value info for numeric summaries
 
 #### ◾ wrapper around `cb_create() |> cb_write()`
