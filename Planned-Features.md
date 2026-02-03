@@ -83,10 +83,6 @@
 
 #### ◾ option to make checkbox variables logical for REDCap data
 
-## SPSS extension
-#### ◾ expose option to specify user missings
-- originally the idea was that the user would instead specify these in SPSS; however SPSS only allows 3 distinct missing values, or else a range which doesn't work for string variables
-
 ## Implemented
 
 #### ◾ ~~refactor internal functions to use quoted variable names instead of quosures where this would reduce complexity~~
