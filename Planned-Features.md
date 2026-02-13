@@ -22,10 +22,6 @@
   - could re-export from moments package; however moments is GPL so would have to switch license
   - probably just do my own implementation as they're pretty straightforward
 
-#### ◾ implement `.rmv_html` and `.rmv_line_breaks` for `cb_create_spss`
-
-#### ◾ move lesser-used options into `.options` arg and/or global options
-
 #### ◾ really ought to add some tests
 - could be just high-level tests to start - e.g., run `cb_create*()`, `cb_summarize_*()` and compare to saved expected outputs
   - for `cb_write()`, could split `cb_write_codebook()` into separate codebook prep and save-to-disk functions; the former would return an openxlsx2 object which could be tested against
@@ -49,8 +45,6 @@
 #### ◾ option to include “total” / “overall” column (or rows) for grouped summaries 
 
 #### ◾ grouped summary for text
-
-#### ◾ option for grouped rows for categorical (+/- text) summaries
 
 #### ◾ other ways of specifying metadata
 - e.g., options to directly pass vectors, and/or helper functions to make metadata dataframe
@@ -84,6 +78,11 @@
 #### ◾ option to make checkbox variables logical for REDCap data
 
 ## Implemented
+#### ◾ ~~implement `.rmv_html` and `.rmv_line_breaks` for `cb_create_spss`~~
+
+#### ◾ ~~move lesser-used options into `.options` arg and/or global options~~
+
+#### ◾ ~~option for grouped rows for categorical (+/- text) summaries~~
 
 #### ◾ ~~refactor internal functions to use quoted variable names instead of quosures where this would reduce complexity~~
 - done for summary and write functions, not create functions
